@@ -1,0 +1,98 @@
+Spring:
+
+Spring Framework anedhi Java-based powerful framework, idi:
+->Enterprise applications develop cheyadaniki use avuthundhi
+->Lightweight
+->Modular
+->Easy to test & maintain
+
+Spring is used to:-
+->Loose Coupling
+->Dependency Injection
+->Reduces Boilerplate Code
+->Easy Testing
+->Transaction Management
+->Scalable Applications
+
+Dependency Injection:-Spring container automatically provides the object 
+dependencies
+
+Example:
+  class Car {
+    Engine engine;
+
+    public Car(Engine engine) {
+        this.engine = engine;
+    }
+}
+
+Types of dependencies:
+1,Constructor Injection->Dependencies are injected through the constructor.
+Example:-
+  public class Student {
+    private Course course;
+
+    public Student(Course course) {
+        this.course = course;
+    }
+}
+
+2,Setter Injection->Dependencies are injected through setter methods.
+Example:-
+  public class Student {
+    private Course course;
+
+    public void setCourse(Course course) {
+        this.course = course;
+    }
+}
+
+3,Field Injection->Dependencies are injected directly into class fields using annotations.
+Example:-
+  @Autowired
+private Course course;
+
+
+Spring Container:-creates object,inject dependencies and manages lifecycle
+Types:-
+1,BeanFactory->Object=bean(Spring Container manage chese object = Spring Bean)
+*congirgation methods:-
+1,XML Configuration:-
+Example:
+   <bean id="student" class="com.example.Student"/>
+2,Annotation Configuration:-
+  Common annotations:
+   *@Component
+   *@Service
+   *@Repository
+   *@Controller
+   *@Autowired
+Example:
+  @Component
+public class Student {
+}
+
+3,java Configuration:-
+Example:
+   @Configuration
+public class AppConfig {
+
+    @Bean
+    public Student student() {
+        return new Student();
+    }
+}
+
+2,ApplicationContext->it is an interface in Spring that represents the IoC container, which manages beans and their dependencies.
+
+
+Spring Modules
+
+Spring framework has many modules:
+->Spring Core
+-Spring Context
+->Spring AOP
+->Spring JDBC
+->Spring ORM
+->Spring MVC
+->Spring Boot
